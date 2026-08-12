@@ -11,13 +11,36 @@ body{
 
 /* Barra de navegação */
 
+
+nav img {
+    width: 350px;
+    height: auto;
+    display: flex;
+    align-items: center;
+}
+
+
 nav {
-    background: #6699CC;
+    background: #97bfe7;
     color: #122D48;
     display: flex;
     justify-content: space-between;
     align-items: center;
     padding: 20px 50px;
+    
+    
+}
+
+#titulo{
+    font-size: 70px;
+    
+}
+
+#subtitulo{
+    font-size: 15px;
+    text-align: center;
+    
+    
 }
 
 .carrinho {
@@ -52,7 +75,246 @@ header p {
 }
 
 /* Produtos */
+/* ============================= */
+/* MODAL DO PRODUTO */
+/* ============================= */
 
+.modal {
+
+    display: none;
+
+    position: fixed;
+
+    z-index: 9999;
+
+    left: 0;
+
+    top: 0;
+
+    width: 100%;
+
+    height: 100%;
+
+    background-color: rgba(0, 0, 0, 0.75);
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 20px;
+
+}
+
+
+.modal.ativo {
+
+    display: flex;
+
+}
+
+
+.modal-conteudo {
+
+    position: relative;
+
+    background-color: white;
+
+    width: 90%;
+
+    max-width: 850px;
+
+    border-radius: 20px;
+
+    padding: 30px;
+
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+
+    animation: abrirModal 0.25s ease;
+
+}
+
+
+@keyframes abrirModal {
+
+    from {
+
+        opacity: 0;
+
+        transform: scale(0.8);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: scale(1);
+
+    }
+
+}
+
+
+.fechar {
+
+    position: absolute;
+
+    top: 15px;
+
+    right: 15px;
+
+    width: 40px;
+
+    height: 40px;
+
+    border: none;
+
+    border-radius: 50%;
+
+    background-color: #222;
+
+    color: white;
+
+    font-size: 20px;
+
+    cursor: pointer;
+
+}
+
+
+.fechar:hover {
+
+    background-color: #e00000;
+
+}
+
+
+.detalhes-produto {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 40px;
+
+}
+
+
+.detalhes-produto img {
+
+    width: 350px;
+
+    height: 350px;
+
+    object-fit: contain;
+
+}
+
+
+.informacoes-produto {
+
+    flex: 1;
+
+}
+
+
+.informacoes-produto h2 {
+
+    font-size: 32px;
+
+    margin-bottom: 20px;
+
+}
+
+
+.informacoes-produto p {
+
+    font-size: 18px;
+
+    line-height: 1.6;
+
+    margin-bottom: 25px;
+
+}
+
+
+.informacoes-produto h3 {
+
+    font-size: 28px;
+
+    color: #008000;
+
+    margin-bottom: 25px;
+
+}
+
+
+#adicionarCarrinho {
+
+    background-color: #111;
+
+    color: white;
+
+    border: none;
+
+    padding: 15px 25px;
+
+    border-radius: 10px;
+
+    font-size: 17px;
+
+    cursor: pointer;
+
+}
+
+
+#adicionarCarrinho:hover {
+
+    background-color: #333;
+
+}
+
+
+/* CURSOR DOS PRODUTOS */
+
+.produto {
+
+    cursor: pointer;
+
+}
+
+
+@media (max-width: 700px) {
+
+    .detalhes-produto {
+
+        flex-direction: column;
+
+        gap: 15px;
+
+        text-align: center;
+
+    }
+
+    .detalhes-produto img {
+
+        width: 220px;
+
+        height: 220px;
+
+    }
+
+    .modal-conteudo {
+
+        padding: 25px 15px;
+
+        max-height: 90vh;
+
+        overflow-y: auto;
+
+    }
+
+}
 .produtos {
     width: 90%;
     margin: 0 auto 50px;
