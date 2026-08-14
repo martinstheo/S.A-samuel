@@ -1,0 +1,254 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>iPhone 15 - Produto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+     <nav>
+        <img src="img/logoip15.jpg" alt="logo">
+        
+         <h2 id="titulo">TechStore Júnior</h2>
+         <h4 id="subtitulo">Acessórios para celular, informática e eletronicos</h4>
+
+        <a href="carrinho.html" class="carrinho">
+            <i class="fa-solid fa-cart-shopping"></i>
+            
+        </a>
+    </nav>
+
+
+    <main class="container">
+
+        <div class="caminho">
+            Início > Celulares > Apple > iPhone 15
+        </div>
+
+
+        <section class="produto">
+
+            <!-- IMAGEM -->
+
+            <div class="imagem-produto">
+
+                <img
+                    src="https://cdsassets.apple.com/live/7WUAS350/images/tech-specs/iphone_15_hero.png"
+                    alt="iPhone 15">
+
+            </div>
+
+
+            <!-- INFORMAÇÕES -->
+
+            <div class="informacoes">
+
+                <p class="condicao">
+                    Novo
+                </p>
+
+                <h1>
+                    Apple iPhone 15
+                </h1>
+
+                <div class="avaliacao">
+                    ⭐⭐⭐⭐⭐
+                    <span>4.8</span>
+                    · 125 avaliações
+                </div>
+
+
+                <div class="preco">
+                    R$ 4.800,00
+                </div>
+
+                <div class="parcelamento">
+                    em até 12x sem juros
+                </div>
+
+
+                <!-- FRETE -->
+
+                <div class="frete">
+
+                    <h3>
+                        🚚 Frete grátis
+                    </h3>
+
+                    <p>
+                        Receba seu produto com segurança e rapidez.
+                    </p>
+
+                </div>
+
+
+                <!-- COMPRA -->
+
+                <div class="compra">
+
+                    <h3>
+                        Comprar este produto
+                    </h3>
+
+                    <div class="quantidade">
+
+                        <span>Quantidade:</span>
+
+                        <select id="quantidade">
+
+                            <option value="1">1 unidade</option>
+                            <option value="2">2 unidades</option>
+                            <option value="3">3 unidades</option>
+                            <option value="4">4 unidades</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <button
+                        class="botao-comprar"
+                        onclick="comprar()">
+
+                        Comprar agora
+
+                    </button>
+
+
+                    <button
+                        class="botao-carrinho"
+                        onclick="adicionarCarrinho()">
+
+                        Adicionar ao carrinho
+
+                    </button>
+
+
+                    <div class="beneficios">
+
+                        <div class="beneficio">
+
+                            <div class="icone">
+                                ✓
+                            </div>
+
+                            <div>
+                                <strong>Compra segura</strong>
+
+                                <p>
+                                    Seus dados estão protegidos.
+                                </p>
+                            </div>
+
+                        </div>
+
+
+                        <div class="beneficio">
+
+                            <div class="icone">
+                                ✓
+                            </div>
+
+                            <div>
+                                <strong>Produto original</strong>
+
+                                <p>
+                                    Garantia de procedência.
+                                </p>
+                            </div>
+
+                        </div>
+
+
+                        <div class="beneficio">
+
+                            <div class="icone">
+                                ✓
+                            </div>
+
+                            <div>
+                                <strong>Entrega rápida</strong>
+
+                                <p>
+                                    Enviamos seu pedido rapidamente.
+                                </p>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- DESCRIÇÃO -->
+
+        <section class="descricao">
+
+            <h2>
+                Descrição do produto
+            </h2>
+
+            <p>
+                O iPhone 15 combina desempenho, câmeras avançadas
+                e um design moderno. É indicado para quem procura
+                velocidade e tecnologia no dia a dia.
+            </p>
+
+            <br>
+
+            <p>
+                O aparelho oferece excelente desempenho para
+                aplicativos, jogos, fotos, vídeos e tarefas
+                cotidianas.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <script>
+
+        function comprar() {
+
+            const quantidade =
+                document.getElementById("quantidade").value;
+
+            alert(
+                "Compra iniciada!\nQuantidade: "
+                + quantidade
+                + " unidade(s)"
+            );
+
+        }
+
+
+        function adicionarCarrinho() {
+
+            const quantidade =
+                document.getElementById("quantidade").value;
+
+            alert(
+                "iPhone 15 adicionado ao carrinho!\nQuantidade: "
+                + quantidade
+            );
+
+        }
+
+    </script>
+
+</body>
+
+</html>
+```

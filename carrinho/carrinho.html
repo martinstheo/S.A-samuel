@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Meu Carrinho</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <nav>
+
+        <img src="img/logo-sa-samuel.png" alt="logo">
+
+        <h2 id="titulo">
+            TechStore Júnior
+        </h2>
+
+        <a href="index.html" class="voltar">
+            Continuar comprando
+        </a>
+
+    </nav>
+
+
+    <main class="carrinho-container">
+
+        <h1>Meu Carrinho</h1>
+
+        <div id="listaCarrinho"></div>
+
+        <div class="total">
+
+            <h2>
+                Total:
+                <span id="total">
+                    R$ 0,00
+                </span>
+            </h2>
+
+            <button onclick="finalizarCompra()">
+                Finalizar compra
+            </button>
+
+        </div>
+
+    </main>
+
+
+    <script>
+
+        function carregarCarrinho() {
+
+            const carrinho =
+                JSON.parse(
+                    localStorage.getItem("carrinho")
+                ) || [];
+
+            const lista =
+                document.getElementById("listaCarrinho");
+
+            const totalElemento =
+                document.getElementById("total");
+
+            lista.innerHTML = "";
+
+            let total = 0;
+
+
+            if (carrinho.length === 0) {
+
+                lista.innerHTML = `
+                    <div class="carrinho-vazio">
+                        <h2>Seu carrinho está vazio.</h2>
+
+                        <p>
+                            Adicione produtos para vê-los aqui.
+                        </p>
+                    </div>
+                `;
+
+                totalElemento.textContent = "R$ 0,00";
+
+                return;
+            }
+
+
+            carrinho.forEach((produto, index) => {
+
+                const subtotal =
+                    produto.preco * produto.quantidade;
+
+                total += subtotal;
+
+
+                lista.innerHTML += `
+
+                    <div class="item-carrinho">
+
+                        <img
+                            src="${produto.imagem}"
+                            alt="${produto.nome}"
+                        >
+
+                        <div class="item-info">
+
+                            <h2>
+                                ${produto.nome}
+                            </h2>
+
+                            <p>
+                                R$ ${produto.preco.toLocaleString(
+                                    "pt-BR",
+                                    {
+                                        minimumFractionDigits: 2
+                                    }
+                                )}
+                            </p>
+
+                            <p>
+                                Quantidade:
+                                ${produto.quantidade}
+                            </p>
+
+                            <strong>
+                                Subtotal:
+                                R$ ${subtotal.toLocaleString(
+                                    "pt-BR",
+                                    {
+                                        minimumFractionDigits: 2
+                                    }
+                                )}
+                            </strong>
+
+                        </div>
+
+                        <button
+                            class="remover"
+                            onclick="removerProduto(${index})">
+
+                            Remover
+
+                        </button>
+
+                    </div>
+
+                `;
+
+            });
+
+
+            totalElemento.textContent =
+                "R$ " +
+                total.toLocaleString(
+                    "pt-BR",
+                    {
+                        minimumFractionDigits: 2
+                    }
+                );
+
+        }
+
+
+        function removerProduto(index) {
+
+            let carrinho =
+                JSON.parse(
+                    localStorage.getItem("carrinho")
+                ) || [];
+
+            carrinho.splice(index, 1);
+
+            localStorage.setItem(
+                "carrinho",
+                JSON.stringify(carrinho)
+            );
+
+            carregarCarrinho();
+
+        }
+
+
+        function finalizarCompra() {
+
+            const carrinho =
+                JSON.parse(
+                    localStorage.getItem("carrinho")
+                ) || [];
+
+            if (carrinho.length === 0) {
+
+                alert("Seu carrinho está vazio!");
+
+                return;
+            }
+
+            alert("Compra finalizada!");
+
+        }
+
+
+        carregarCarrinho();
+
+    </script>
+
+</body>
+
+</html>
