@@ -21,26 +21,29 @@ nav img {
 
 
 nav {
-    background: #97bfe7;
+   background: #97bfe7;
     color: #122D48;
-    display: flex;
-    justify-content: space-between;
+    display: grid;
+    grid-template-columns: 350px 1fr 350px;
     align-items: center;
     padding: 20px 50px;
-    
-    
 }
 
-#titulo{
+.textos-nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#titulo {
     font-size: 70px;
-    
+    margin: 0;
 }
 
-#subtitulo{
+#subtitulo {
     font-size: 15px;
     text-align: center;
-    
-    
+    margin: 5px 0 0;
 }
 
 .carrinho {
@@ -54,25 +57,23 @@ nav {
     color: #0d6efd;
 }
 
+.banner {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.banner img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
 /* Cabeçalho */
 
 /* Cabeçalho */
 
-header {
-    text-align: center;
-    padding: 35px 20px;
-}
 
-header h1 {
-    font-size: 38px;
-    color: #122D48;
-    margin-bottom: 10px;
-}
-
-header p {
-    color: #555;
-    font-size: 18px;
-}
 
 /* Produtos */
 /* ============================= */
