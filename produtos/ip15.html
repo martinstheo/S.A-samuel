@@ -13,12 +13,14 @@
 <body>
 
      <nav>
-        <img src="img/logoip15.jpg" alt="logo">
-        
-         <h2 id="titulo">TechStore Júnior</h2>
-         <h4 id="subtitulo">Acessórios para celular, informática e eletronicos</h4>
-
-        <a href="carrinho.html" class="carrinho">
+        <a href="../index.html">
+        <img src="img/logo-sa-samuel.png" alt="logo">
+        </a>
+        <div class="textos-nav">
+        <h2 id="titulo">TechStore Júnior</h2>
+        <h4 id="subtitulo">Acessórios para celular, informática e eletronicos</h4>
+    </div>
+        <a href="carrinho/carrinho.html" class="carrinho">
             <i class="fa-solid fa-cart-shopping"></i>
             
         </a>
@@ -220,33 +222,72 @@
 
     <script>
 
-        function comprar() {
+function comprar() {
 
-            const quantidade =
-                document.getElementById("quantidade").value;
+    adicionarCarrinho();
 
-            alert(
-                "Compra iniciada!\nQuantidade: "
-                + quantidade
-                + " unidade(s)"
-            );
+    window.location.href = "../carrinho/carrinho.html";
 
-        }
+}
 
 
-        function adicionarCarrinho() {
+function adicionarCarrinho() {
 
-            const quantidade =
-                document.getElementById("quantidade").value;
+    const quantidade =
+        parseInt(document.getElementById("quantidade").value);
 
-            alert(
-                "iPhone 15 adicionado ao carrinho!\nQuantidade: "
-                + quantidade
-            );
+    const produto = {
 
-        }
+        id: "iphone15",
 
-    </script>
+        nome: "Apple iPhone 15",
+
+        preco: 4800,
+
+        imagem: "https://cdsassets.apple.com/live/7WUAS350/images/tech-specs/iphone_15_hero.png",
+
+        quantidade: quantidade
+
+    };
+
+
+    let carrinho =
+        JSON.parse(localStorage.getItem("carrinho")) || [];
+
+
+    // Verifica se o produto já está no carrinho
+
+    const produtoExistente =
+        carrinho.find(item => item.id === produto.id);
+
+
+    if (produtoExistente) {
+
+        produtoExistente.quantidade += quantidade;
+
+    } else {
+
+        carrinho.push(produto);
+
+    }
+
+
+    // Salva o carrinho
+
+    localStorage.setItem(
+        "carrinho",
+        JSON.stringify(carrinho)
+    );
+
+
+    alert(
+        produto.nome +
+        " foi adicionado ao carrinho!"
+    );
+
+}
+
+</script>
 
 </body>
 

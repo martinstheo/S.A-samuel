@@ -21,7 +21,7 @@
         <h2 id="titulo">TechStore Júnior</h2>
         <h4 id="subtitulo">Acessórios para celular, informática e eletronicos</h4>
     </div>
-        <a href="carrinho.html" class="carrinho">
+        <a href="carrinho/carrinho.html" class="carrinho">
             <i class="fa-solid fa-cart-shopping"></i>
             
         </a>
@@ -51,18 +51,19 @@
         </div>
 
 
-        <div class="produto" onclick="abrirProduto('iPhone 16', 'R$ 5.221,00', 'https://www.infomoney.com.br/wp-content/uploads/2024/09/Apple-iPhone-16-finish-lineup-240909.jpg?quality=50&strip=all', 'O iPhone 16 combina desempenho, câmeras avançadas e um design moderno. É indicado para quem procura velocidade e tecnologia no dia a dia.')">
-
+        <div class="produto">
             <img src="https://www.infomoney.com.br/wp-content/uploads/2024/09/Apple-iPhone-16-finish-lineup-240909.jpg?quality=50&strip=all" alt="iPhone 16">
 
             <h3>iPhone 16</h3>
 
             <p class="preco">R$ 5.221,00</p>
 
+            <a href="produtos/ip16.html">visualizar</a>
+
         </div>
 
 
-        <div class="produto" onclick="abrirProduto('iPhone 16 Pro Max', 'R$ 10.999,00', 'https://www.apple.com/newsroom/images/2024/09/apple-debuts-iphone-16-pro-and-iphone-16-pro-max/article/Apple-iPhone-16-Pro-finish-lineup-240909_big.jpg.large.jpg', 'O iPhone 16 Pro Max é um modelo premium, com grande desempenho, tela de alta qualidade e sistema de câmeras avançado.')">
+        <div class="produto">
 
             <img src="https://www.apple.com/newsroom/images/2024/09/apple-debuts-iphone-16-pro-and-iphone-16-pro-max/article/Apple-iPhone-16-Pro-finish-lineup-240909_big.jpg.large.jpg" alt="iPhone 16 Pro Max">
 
@@ -70,10 +71,12 @@
 
             <p class="preco">R$ 10.999,00</p>
 
+            <a href="produtos/ip16max.html">visualizar</a>
+
         </div>
 
 
-        <div class="produto" onclick="abrirProduto('iPhone 17', 'R$ 7.999,00', 'https://cdn.awsli.com.br/2500x2500/2549/2549769/produto/370977456/01-0fc17xedh2.png', 'O iPhone 17 apresenta um visual moderno e recursos voltados para desempenho, fotografia e entretenimento.')">
+        <div class="produto">
 
             <img src="https://cdn.awsli.com.br/2500x2500/2549/2549769/produto/370977456/01-0fc17xedh2.png" alt="iPhone 17">
 
@@ -81,10 +84,12 @@
 
             <p class="preco">R$ 7.999,00</p>
 
+            <a href="produtos/ip17.html">visualizar</a>
+
         </div>
 
 
-        <div class="produto" onclick="abrirProduto('iPhone 17 Pro Max', 'R$ 12.499,00', 'https://cdn.awsli.com.br/2500x2500/2549/2549769/produto/370980523/01-3e29zaz9ns.png', 'O iPhone 17 Pro Max é uma opção avançada para quem busca máximo desempenho, câmeras de alta qualidade e tecnologia de ponta.')">
+        <div class="produto">
 
             <img src="https://cdn.awsli.com.br/2500x2500/2549/2549769/produto/370980523/01-3e29zaz9ns.png" alt="iPhone 17 Pro Max">
 
@@ -92,44 +97,13 @@
 
             <p class="preco">R$ 12.499,00</p>
 
+            <a href="produtos/ip17max.html">visualizar</a>
+
         </div>
 
     </div>
 
 </section>
-
-
-<!-- JANELA DE DETALHES DO PRODUTO -->
-
-<div id="modalProduto" class="modal">
-
-    <div class="modal-conteudo">
-
-        <button class="fechar" onclick="fecharProduto()">×</button>
-
-        <img id="modalImagem" src="" alt="Produto">
-
-        <div class="modal-info">
-
-            <h2 id="modalNome"></h2>
-
-            <p id="modalDescricao"></p>
-
-            <h3 id="modalPreco"></h3>
-
-            <button class="botao-carrinho" onclick="adicionarCarrinho()">
-
-                🛒 Adicionar ao carrinho
-
-            </button>
-
-        </div>
-
-    </div>
-
-</div>
-    </section>
-
 </body>
 
 </html>

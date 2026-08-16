@@ -1,116 +1,173 @@
+/* ============================= */
+/* CONFIGURAÇÕES GERAIS */
+/* ============================= */
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: Arial, sans-serif;
 }
 
 body {
-    background-color: #f2f2f2;
-    color: #122D48;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f5f5;
+    color: #222;
 }
 
 
-/* =========================
-   BARRA DE NAVEGAÇÃO
-========================= */
+/* ============================= */
+/* NAVBAR */
+/* ============================= */
 
 nav {
-    background: #97bfe7;
-    color: #122D48;
+    width: 100%;
+    min-height: 90px;
+
+    background-color: #111827;
 
     display: flex;
-    justify-content: space-between;
     align-items: center;
 
-    padding: 20px 50px;
+    padding: 10px 7%;
+
+    gap: 20px;
 }
 
 nav img {
-    width: 350px;
-    height: auto;
+    width: 65px;
+    height: 65px;
+
+    object-fit: contain;
+}
+
+.textos-nav {
+    flex: 1;
+
+    display: flex;
+    flex-direction: column;
 }
 
 #titulo {
-    font-size: 70px;
+    color: white;
+
+    font-size: 25px;
+
+    margin-bottom: 4px;
 }
 
 #subtitulo {
-    font-size: 15px;
-    text-align: center;
+    color: #cbd5e1;
+
+    font-size: 13px;
+
+    font-weight: normal;
 }
 
+
+/* ============================= */
+/* CARRINHO */
+/* ============================= */
+
 .carrinho {
-    color: #122D48;
-    font-size: 28px;
+    width: 50px;
+    height: 50px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
     text-decoration: none;
-    transition: 0.3s;
+
+    border-radius: 50%;
+
+    transition: 0.2s;
+}
+
+.carrinho i {
+    color: white;
+
+    font-size: 25px;
 }
 
 .carrinho:hover {
-    color: #0d6efd;
+    background-color: #374151;
+
+    transform: scale(1.05);
 }
 
 
-/* =========================
-   CONTAINER
-========================= */
+/* ============================= */
+/* CONTAINER */
+/* ============================= */
 
 .container {
     width: 90%;
+
     max-width: 1200px;
-    margin: 30px auto 60px;
+
+    margin: 35px auto;
 }
 
 
-/* =========================
-   CAMINHO
-========================= */
+/* ============================= */
+/* CAMINHO */
+/* ============================= */
 
 .caminho {
-    color: #555;
+    color: #6b7280;
+
     font-size: 14px;
-    margin-bottom: 20px;
+
+    margin-bottom: 25px;
 }
 
 
-/* =========================
-   PRODUTO
-========================= */
+/* ============================= */
+/* PRODUTO */
+/* ============================= */
 
 .produto {
     background-color: white;
 
-    border-radius: 10px;
+    border-radius: 14px;
 
-    padding: 30px;
+    padding: 35px;
 
-    display: flex;
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
     gap: 50px;
 
-    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.15);
-
-    cursor: default;
+    box-shadow:
+        0 4px 15px rgba(0, 0, 0, 0.08);
 }
 
 
-/* =========================
-   IMAGEM DO PRODUTO
-========================= */
+/* ============================= */
+/* IMAGEM DO PRODUTO */
+/* ============================= */
 
 .imagem-produto {
-    width: 55%;
-
     display: flex;
+
     align-items: center;
     justify-content: center;
 
-    min-height: 500px;
+    min-height: 450px;
+
+    background-color: #fafafa;
+
+    border-radius: 12px;
 }
 
 .imagem-produto img {
-    width: 450px;
-    height: 500px;
+    width: 100%;
+
+    max-width: 500px;
+
+    height: 430px;
 
     object-fit: contain;
 
@@ -122,96 +179,109 @@ nav img {
 }
 
 
-/* =========================
-   INFORMAÇÕES
-========================= */
+/* ============================= */
+/* INFORMAÇÕES */
+/* ============================= */
 
 .informacoes {
-    width: 45%;
-
-    padding: 20px 0 20px 30px;
-
-    border-left: 1px solid #ddd;
+    padding: 10px 0;
 }
 
 .condicao {
-    color: #777;
+    display: inline-block;
 
-    font-size: 14px;
+    background-color: #dcfce7;
 
-    margin-bottom: 10px;
+    color: #15803d;
+
+    padding: 6px 12px;
+
+    border-radius: 20px;
+
+    font-size: 13px;
+
+    font-weight: bold;
+
+    margin-bottom: 15px;
 }
 
 .informacoes h1 {
-    color: #122D48;
+    font-size: 34px;
 
-    font-size: 32px;
+    color: #111827;
 
     margin-bottom: 15px;
 }
 
 
-/* =========================
-   AVALIAÇÃO
-========================= */
+/* ============================= */
+/* AVALIAÇÃO */
+/* ============================= */
 
 .avaliacao {
-    color: #0d6efd;
+    color: #f59e0b;
 
-    font-size: 15px;
+    font-size: 16px;
 
     margin-bottom: 25px;
 }
 
 .avaliacao span {
+    color: #111827;
+
     font-weight: bold;
 }
 
+.avaliacao {
+    color: #f59e0b;
+}
 
-/* =========================
-   PREÇO
-========================= */
+
+/* ============================= */
+/* PREÇO */
+/* ============================= */
 
 .preco {
-    color: #0d6efd;
-
-    font-size: 32px;
+    font-size: 35px;
 
     font-weight: bold;
 
-    margin-bottom: 10px;
+    color: #16a34a;
+
+    margin-bottom: 5px;
 }
 
 .parcelamento {
-    color: #008000;
+    color: #6b7280;
 
-    font-size: 17px;
-
-    font-weight: bold;
+    font-size: 14px;
 
     margin-bottom: 25px;
 }
 
 
-/* =========================
-   FRETE
-========================= */
+/* ============================= */
+/* FRETE */
+/* ============================= */
 
 .frete {
-    border-top: 1px solid #ddd;
-    border-bottom: 1px solid #ddd;
+    background-color: #f0fdf4;
 
-    padding: 20px 0;
+    border: 1px solid #bbf7d0;
+
+    border-radius: 10px;
+
+    padding: 15px;
 
     margin-bottom: 25px;
 }
 
 .frete h3 {
-    color: #008000;
+    color: #15803d;
 
-    font-size: 19px;
+    font-size: 17px;
 
-    margin-bottom: 8px;
+    margin-bottom: 6px;
 }
 
 .frete p {
@@ -221,137 +291,134 @@ nav img {
 }
 
 
-/* =========================
-   ÁREA DE COMPRA
-========================= */
+/* ============================= */
+/* ÁREA DE COMPRA */
+/* ============================= */
 
 .compra {
-    border: 1px solid #ddd;
+    border-top: 1px solid #e5e7eb;
 
-    border-radius: 10px;
-
-    padding: 20px;
-
-    background-color: #fafafa;
+    padding-top: 25px;
 }
 
 .compra h3 {
-    color: #122D48;
-
     font-size: 20px;
 
-    margin-bottom: 20px;
+    margin-bottom: 18px;
 }
 
 
-/* =========================
-   QUANTIDADE
-========================= */
+/* ============================= */
+/* QUANTIDADE */
+/* ============================= */
 
 .quantidade {
     display: flex;
 
     align-items: center;
 
-    gap: 10px;
+    gap: 12px;
 
-    margin-bottom: 20px;
+    margin-bottom: 18px;
 }
 
 .quantidade span {
-    font-size: 15px;
-    color: #555;
+    font-weight: bold;
 }
 
 .quantidade select {
     padding: 9px 12px;
 
-    border: 1px solid #bbb;
+    border: 1px solid #d1d5db;
 
-    border-radius: 6px;
+    border-radius: 7px;
 
     background-color: white;
 
-    color: #122D48;
+    font-size: 14px;
 
     cursor: pointer;
 }
 
+.quantidade select:focus {
+    outline: none;
 
-/* =========================
-   BOTÃO COMPRAR
-========================= */
+    border-color: #111827;
+}
 
-.botao-comprar {
+
+/* ============================= */
+/* BOTÕES DE COMPRA */
+/* ============================= */
+
+.botao-comprar,
+.botao-carrinho {
     width: 100%;
 
-    padding: 13px;
+    padding: 14px;
 
-    border: none;
+    border-radius: 8px;
 
-    border-radius: 6px;
-
-    background-color: #6699CC;
-
-    color: #122D48;
-
-    font-size: 17px;
+    font-size: 16px;
 
     font-weight: bold;
 
     cursor: pointer;
 
-    transition: 0.3s;
+    transition: 0.2s;
 
     margin-bottom: 10px;
 }
 
-.botao-comprar:hover {
-    background-color: #4d84bc;
 
-    transform: scale(1.02);
-}
+/* COMPRAR AGORA */
 
-
-/* =========================
-   BOTÃO CARRINHO
-========================= */
-
-.botao-carrinho {
-    width: 100%;
-
-    padding: 13px;
-
-    border: none;
-
-    border-radius: 6px;
-
-    background-color: #122D48;
+.botao-comprar {
+    background-color: #16a34a;
 
     color: white;
 
-    font-size: 17px;
+    border: none;
+}
 
-    font-weight: bold;
+.botao-comprar:hover {
+    background-color: #15803d;
 
-    cursor: pointer;
+    transform: translateY(-2px);
+}
 
-    transition: 0.3s;
+
+/* ADICIONAR AO CARRINHO */
+
+.botao-carrinho {
+    background-color: white;
+
+    color: #111827;
+
+    border: 2px solid #111827;
 }
 
 .botao-carrinho:hover {
-    background-color: #1d466d;
+    background-color: #111827;
 
-    transform: scale(1.02);
+    color: white;
+
+    transform: translateY(-2px);
 }
 
 
-/* =========================
-   BENEFÍCIOS
-========================= */
+/* ============================= */
+/* BENEFÍCIOS */
+/* ============================= */
 
 .beneficios {
     margin-top: 25px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 15px;
 }
 
 .beneficio {
@@ -360,14 +427,24 @@ nav img {
     align-items: flex-start;
 
     gap: 12px;
-
-    margin-bottom: 18px;
 }
 
 .icone {
-    color: #008000;
+    width: 30px;
+    height: 30px;
 
-    font-size: 22px;
+    min-width: 30px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background-color: #dcfce7;
+
+    color: #16a34a;
+
+    border-radius: 50%;
 
     font-weight: bold;
 }
@@ -375,21 +452,19 @@ nav img {
 .beneficio strong {
     display: block;
 
-    color: #122D48;
-
-    margin-bottom: 4px;
+    margin-bottom: 3px;
 }
 
 .beneficio p {
-    color: #666;
+    color: #6b7280;
 
-    font-size: 14px;
+    font-size: 13px;
 }
 
 
-/* =========================
-   DESCRIÇÃO
-========================= */
+/* ============================= */
+/* DESCRIÇÃO */
+/* ============================= */
 
 .descricao {
     background-color: white;
@@ -398,21 +473,18 @@ nav img {
 
     padding: 30px;
 
-    border-radius: 10px;
+    border-radius: 14px;
 
-    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.15);
+    box-shadow:
+        0 4px 15px rgba(0, 0, 0, 0.08);
 }
 
 .descricao h2 {
-    color: #122D48;
+    font-size: 24px;
 
-    font-size: 26px;
+    margin-bottom: 18px;
 
-    margin-bottom: 20px;
-
-    padding-bottom: 15px;
-
-    border-bottom: 1px solid #ddd;
+    color: #111827;
 }
 
 .descricao p {
@@ -424,109 +496,152 @@ nav img {
 }
 
 
-/* =========================
-   RESPONSIVIDADE
-========================= */
+/* ============================= */
+/* RESPONSIVIDADE - TABLET */
+/* ============================= */
 
 @media (max-width: 900px) {
 
-    nav {
-        padding: 15px 25px;
-    }
-
-    nav img {
-        width: 220px;
-    }
-
-    #titulo {
-        font-size: 40px;
-    }
-
-    #subtitulo {
-        display: none;
-    }
-
     .produto {
-        flex-direction: column;
+        grid-template-columns: 1fr;
 
-        gap: 20px;
+        gap: 30px;
+
+        padding: 25px;
     }
 
     .imagem-produto {
-        width: 100%;
-
-        min-height: 400px;
+        min-height: 350px;
     }
 
     .imagem-produto img {
-        width: 350px;
-        height: 400px;
+        height: 350px;
     }
 
-    .informacoes {
-        width: 100%;
-
-        border-left: none;
-
-        border-top: 1px solid #ddd;
-
-        padding: 30px 0 0;
-    }
 }
 
 
-/* =========================
-   CELULAR
-========================= */
+/* ============================= */
+/* RESPONSIVIDADE - CELULAR */
+/* ============================= */
 
 @media (max-width: 600px) {
 
     nav {
-        padding: 15px;
+        padding: 12px 5%;
 
-        flex-wrap: wrap;
-
-        justify-content: center;
+        min-height: 80px;
     }
 
     nav img {
-        width: 180px;
+        width: 50px;
+        height: 50px;
     }
 
     #titulo {
-        font-size: 30px;
+        font-size: 20px;
+    }
+
+    #subtitulo {
+        font-size: 10px;
     }
 
     .carrinho {
-        font-size: 24px;
+        width: 42px;
+        height: 42px;
     }
+
+    .carrinho i {
+        font-size: 21px;
+    }
+
+
+    /* CONTAINER */
 
     .container {
-        width: 95%;
+        width: 94%;
+
+        margin: 25px auto;
     }
+
+
+    /* PRODUTO */
 
     .produto {
-        padding: 20px;
+        padding: 18px;
+
+        border-radius: 10px;
     }
 
+
+    /* IMAGEM */
+
     .imagem-produto {
-        min-height: 300px;
+        min-height: 280px;
     }
 
     .imagem-produto img {
-        width: 250px;
-        height: 300px;
+        height: 280px;
     }
 
+
+    /* INFORMAÇÕES */
+
     .informacoes h1 {
-        font-size: 26px;
+        font-size: 27px;
     }
 
     .preco {
-        font-size: 28px;
+        font-size: 29px;
     }
+
+
+    /* QUANTIDADE */
+
+    .quantidade {
+        flex-direction: column;
+
+        align-items: flex-start;
+    }
+
+
+    /* DESCRIÇÃO */
 
     .descricao {
         padding: 20px;
     }
+
+    .descricao h2 {
+        font-size: 21px;
+    }
+
+    .descricao p {
+        font-size: 14px;
+    }
+
+}
+
+
+/* ============================= */
+/* CELULARES PEQUENOS */
+/* ============================= */
+
+@media (max-width: 400px) {
+
+    .informacoes h1 {
+        font-size: 24px;
+    }
+
+    .preco {
+        font-size: 26px;
+    }
+
+    .imagem-produto {
+        min-height: 230px;
+    }
+
+    .imagem-produto img {
+        height: 230px;
+    }
+
 }
