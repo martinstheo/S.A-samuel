@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 
@@ -6,43 +5,54 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>iPhone 15 - Produto</title>
+    <title>iPhone 16 - Produto</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-     <nav>
+    <nav>
+
         <a href="../index.html">
-        <img src="img/logo-sa-samuel.png" alt="logo">
+            <img src="../img/logo-sa-samuel.png" alt="logo">
         </a>
+
         <div class="textos-nav">
-        <h2 id="titulo">TechStore Júnior</h2>
-        <h4 id="subtitulo">Acessórios para celular, informática e eletronicos</h4>
-    </div>
-        <a href="carrinho/carrinho.html" class="carrinho">
-            <i class="fa-solid fa-cart-shopping"></i>
-            
+
+            <h2 id="titulo">
+                TechStore Júnior
+            </h2>
+
+            <h4 id="subtitulo">
+                Acessórios para celular, informática e eletronicos
+            </h4>
+
+        </div>
+
+        <a href="../carrinho/carrinho.html" class="carrinho">
+            🛒
         </a>
+
     </nav>
 
 
     <main class="container">
 
         <div class="caminho">
-            Início > Celulares > Apple > iPhone 15
+            Início > Celulares > Apple > iPhone 16
         </div>
 
 
         <section class="produto">
 
-            <!-- IMAGEM -->
+            <!-- IMAGEM DO PRODUTO -->
 
             <div class="imagem-produto">
 
                 <img
-                    src="https://cdsassets.apple.com/live/7WUAS350/images/tech-specs/iphone_15_hero.png"
-                    alt="iPhone 15">
+                    src="https://www.infomoney.com.br/wp-content/uploads/2024/09/Apple-iPhone-16-finish-lineup-240909.jpg?quality=50&strip=all"
+                    alt="iPhone 16">
 
             </div>
 
@@ -56,19 +66,26 @@
                 </p>
 
                 <h1>
-                    Apple iPhone 15
+                    iPhone 16
                 </h1>
 
                 <div class="avaliacao">
+
                     ⭐⭐⭐⭐⭐
-                    <span>4.8</span>
+
+                    <span>
+                        4.8
+                    </span>
+
                     · 125 avaliações
+
                 </div>
 
 
                 <div class="preco">
-                    R$ 4.800,00
+                    R$ 5.221,00
                 </div>
+
 
                 <div class="parcelamento">
                     em até 12x sem juros
@@ -98,16 +115,30 @@
                         Comprar este produto
                     </h3>
 
+
                     <div class="quantidade">
 
-                        <span>Quantidade:</span>
+                        <span>
+                            Quantidade:
+                        </span>
 
                         <select id="quantidade">
 
-                            <option value="1">1 unidade</option>
-                            <option value="2">2 unidades</option>
-                            <option value="3">3 unidades</option>
-                            <option value="4">4 unidades</option>
+                            <option value="1">
+                                1 unidade
+                            </option>
+
+                            <option value="2">
+                                2 unidades
+                            </option>
+
+                            <option value="3">
+                                3 unidades
+                            </option>
+
+                            <option value="4">
+                                4 unidades
+                            </option>
 
                         </select>
 
@@ -132,6 +163,8 @@
                     </button>
 
 
+                    <!-- BENEFÍCIOS -->
+
                     <div class="beneficios">
 
                         <div class="beneficio">
@@ -141,11 +174,15 @@
                             </div>
 
                             <div>
-                                <strong>Compra segura</strong>
+
+                                <strong>
+                                    Compra segura
+                                </strong>
 
                                 <p>
                                     Seus dados estão protegidos.
                                 </p>
+
                             </div>
 
                         </div>
@@ -158,11 +195,15 @@
                             </div>
 
                             <div>
-                                <strong>Produto original</strong>
+
+                                <strong>
+                                    Produto original
+                                </strong>
 
                                 <p>
                                     Garantia de procedência.
                                 </p>
+
                             </div>
 
                         </div>
@@ -175,11 +216,15 @@
                             </div>
 
                             <div>
-                                <strong>Entrega rápida</strong>
+
+                                <strong>
+                                    Entrega rápida
+                                </strong>
 
                                 <p>
                                     Enviamos seu pedido rapidamente.
                                 </p>
+
                             </div>
 
                         </div>
@@ -202,17 +247,18 @@
             </h2>
 
             <p>
-                O iPhone 15 combina desempenho, câmeras avançadas
-                e um design moderno. É indicado para quem procura
-                velocidade e tecnologia no dia a dia.
+                O iPhone 16 combina alto desempenho,
+                câmeras avançadas e um design moderno.
+                É indicado para quem procura velocidade
+                e tecnologia no dia a dia.
             </p>
 
             <br>
 
             <p>
-                O aparelho oferece excelente desempenho para
-                aplicativos, jogos, fotos, vídeos e tarefas
-                cotidianas.
+                O aparelho oferece excelente desempenho
+                para aplicativos, jogos, fotos, vídeos
+                e tarefas cotidianas.
             </p>
 
         </section>
@@ -220,75 +266,89 @@
     </main>
 
 
-   <script>
+    <script>
 
-function comprar() {
+        const produto = {
 
-    adicionarCarrinho();
+            id: "iphone16",
 
-    window.location.href = "../carrinho/carrinho.html";
+            nome: "iPhone 16",
 
-}
+            preco: 5221,
 
+            imagem: "https://www.infomoney.com.br/wp-content/uploads/2024/09/Apple-iPhone-16-finish-lineup-240909.jpg?quality=50&strip=all"
 
-function adicionarCarrinho() {
-
-    const quantidade =
-        parseInt(document.getElementById("quantidade").value);
-
-    const produto = {
-
-        id: "iphone15",
-
-        nome: "Apple iPhone 15",
-
-        preco: 4800,
-
-        imagem: "https://cdsassets.apple.com/live/7WUAS350/images/tech-specs/iphone_15_hero.png",
-
-        quantidade: quantidade
-
-    };
+        };
 
 
-    let carrinho =
-        JSON.parse(localStorage.getItem("carrinho")) || [];
+        function adicionarCarrinho() {
+
+            const quantidade =
+                parseInt(
+                    document.getElementById("quantidade").value
+                );
 
 
-    // Verifica se o produto já está no carrinho
-
-    const produtoExistente =
-        carrinho.find(item => item.id === produto.id);
-
-
-    if (produtoExistente) {
-
-        produtoExistente.quantidade += quantidade;
-
-    } else {
-
-        carrinho.push(produto);
-
-    }
+            let carrinho =
+                JSON.parse(
+                    localStorage.getItem("carrinho")
+                ) || [];
 
 
-    // Salva o carrinho
-
-    localStorage.setItem(
-        "carrinho",
-        JSON.stringify(carrinho)
-    );
+            const produtoExistente =
+                carrinho.find(
+                    item => item.id === produto.id
+                );
 
 
-    alert(
-        produto.nome +
-        " foi adicionado ao carrinho!"
-    );
+            if (produtoExistente) {
 
-}
+                produtoExistente.quantidade += quantidade;
 
-</script>
+            } else {
+
+                carrinho.push({
+
+                    id: produto.id,
+
+                    nome: produto.nome,
+
+                    preco: produto.preco,
+
+                    imagem: produto.imagem,
+
+                    quantidade: quantidade
+
+                });
+
+            }
+
+
+            localStorage.setItem(
+                "carrinho",
+                JSON.stringify(carrinho)
+            );
+
+
+            alert(
+                produto.nome +
+                " foi adicionado ao carrinho!"
+            );
+
+        }
+
+
+        function comprar() {
+
+            adicionarCarrinho();
+
+            window.location.href =
+                "../carrinho/carrinho.html";
+
+        }
+
+    </script>
+
 </body>
 
 </html>
-```

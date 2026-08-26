@@ -35,7 +35,7 @@
         <div class="total">
 
             <h2>
-                Total:
+                
                 <span id="total">
                     R$ 0,00
                 </span>
@@ -50,7 +50,7 @@
     </main>
 
 
-    <script>
+<script>
 
 function carregarCarrinho() {
 
@@ -169,14 +169,86 @@ function carregarCarrinho() {
     });
 
 
-    totalElemento.textContent =
-        "R$ " +
-        total.toLocaleString(
-            "pt-BR",
-            {
-                minimumFractionDigits: 2
+    // DESCONTO
+
+    let desconto = 0;
+
+    if (total > 10000) {
+
+        desconto = total * 0.05;
+
+    }
+
+
+    // TOTAL FINAL
+
+    const totalFinal =
+        total - desconto;
+
+
+    // Mostra o total
+
+    totalElemento.innerHTML = `
+
+        <div class="resumo-compra">
+
+            <p>
+                Subtotal:
+                <strong>
+                    R$ ${total.toLocaleString(
+                        "pt-BR",
+                        {
+                            minimumFractionDigits: 2
+                        }
+                    )}
+                </strong>
+            </p>
+
+
+            ${
+                desconto > 0
+                ?
+                `
+                <p class="desconto">
+
+                    Desconto de 5%:
+                    <strong>
+                        - R$ ${desconto.toLocaleString(
+                            "pt-BR",
+                            {
+                                minimumFractionDigits: 2
+                            }
+                        )}
+                    </strong>
+
+                </p>
+                `
+                :
+                `
+                <p>
+                    Adicione mais produtos para ganhar
+                    5% de desconto em compras acima de
+                    R$ 10.000,00.
+                </p>
+                `
             }
-        );
+
+
+            <h2>
+
+                Total:
+                R$ ${totalFinal.toLocaleString(
+                    "pt-BR",
+                    {
+                        minimumFractionDigits: 2
+                    }
+                )}
+
+            </h2>
+
+        </div>
+
+    `;
 
 }
 
@@ -251,7 +323,61 @@ function finalizarCompra() {
     }
 
 
-    alert("Compra finalizada com sucesso!");
+    // Calcula o total
+
+    let total = 0;
+
+    carrinho.forEach(produto => {
+
+        total +=
+            produto.preco *
+            produto.quantidade;
+
+    });
+
+
+    // Calcula desconto
+
+    let desconto = 0;
+
+    if (total > 10000) {
+
+        desconto = total * 0.05;
+
+    }
+
+
+    const totalFinal =
+        total - desconto;
+
+
+    alert(
+        "Compra finalizada com sucesso!\n\n" +
+
+        "Subtotal: R$ " +
+        total.toLocaleString(
+            "pt-BR",
+            {
+                minimumFractionDigits: 2
+            }
+        ) +
+
+        "\nDesconto: R$ " +
+        desconto.toLocaleString(
+            "pt-BR",
+            {
+                minimumFractionDigits: 2
+            }
+        ) +
+
+        "\nTotal: R$ " +
+        totalFinal.toLocaleString(
+            "pt-BR",
+            {
+                minimumFractionDigits: 2
+            }
+        )
+    );
 
 
     // Limpa o carrinho
@@ -267,6 +393,7 @@ function finalizarCompra() {
 carregarCarrinho();
 
 </script>
+
 
 </body>
 
